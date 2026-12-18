@@ -1,0 +1,18 @@
+{
+  "stable": {
+    "Creator": {
+      "version": "1.5.6"
+    },
+    "Client": {
+      "version": "1.5.6"
+    }
+  },
+  "beta": {
+"Creator": {
+      "version": "2.0.29"
+    },
+    "Client": {
+      "version": "2.0.29"
+    }
+}
+}
