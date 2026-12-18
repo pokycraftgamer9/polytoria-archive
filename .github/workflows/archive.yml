@@ -21,6 +21,7 @@ jobs:
   archive:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         release: ${{ github.event_name == 'schedule' && fromJson('["stable", "beta"]') || fromJson(format('["{0}"]', github.event.inputs.release)) }}
     env:
