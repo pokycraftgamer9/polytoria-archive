@@ -9,7 +9,7 @@ import requests
 API_URL_TEMPLATE = "https://api.polytoria.com/v1/launcher/updates?os=windows&release={release}"
 USER_AGENT = "PolytoriaLauncher/1.0"
 COMPONENTS = ["Creator", "Client"]
-VERSIONS_FILE = "versions.json"
+VERSIONS_FILE = "versionsUNITY.json"
 
 def parse_version(version: str):
     """Parse version string into a comparable tuple.
