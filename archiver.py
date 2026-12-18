@@ -202,7 +202,7 @@ def archive_release(release: str):
             continue
 
         version = info["Version"]
-        target_release = "beta" if is_beta_version(version) else "stable"
+        target_release = "beta" if is_beta_version(release.lower) else "stable"
         stored_versions = versions[target_release]
         updated_section = updated_versions[target_release]
         prerelease = target_release == "beta"
