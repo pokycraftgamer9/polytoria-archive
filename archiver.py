@@ -27,9 +27,8 @@ def parse_version(version: str):
 
 
 def is_beta_version(version: str):
-    parts = version.split("-")
-    return len(parts) > 1 and parts[1].startswith("beta")
-
+    return release.lower().startswith("beta")
+    
 
 def get_xsrf_token_and_session(pt_auth: str):
     if not pt_auth:
