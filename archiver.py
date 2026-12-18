@@ -9,7 +9,7 @@ import requests
 API_URL_TEMPLATE = "https://api.polytoria.com/v1/launcher/updates?os=windows&release={release}"
 USER_AGENT = "PolytoriaLauncher/1.0"
 COMPONENTS = ["Creator", "Client"]
-VERSIONS_FILE = "versions.json"
+VERSIONS_FILE = "versionsUNITY.json"
 
 def parse_version(version: str):
     """Parse version string into a comparable tuple.
@@ -26,10 +26,9 @@ def parse_version(version: str):
     return base_version + (1,)
 
 
-def is_beta_version(version: str):
-    parts = version.split("-")
-    return len(parts) > 1 and parts[1].startswith("beta")
-
+def is_beta_version(release: str):
+    return release.startswith("beta") # This is the part where he kills you
+    
 
 def get_xsrf_token_and_session(pt_auth: str):
     if not pt_auth:
@@ -203,7 +202,7 @@ def archive_release(release: str):
             continue
 
         version = info["Version"]
-        target_release = "beta" if is_beta_version(version) else "stable"
+        target_release = "beta" if is_beta_version(release.lower) else "stable"
         stored_versions = versions[target_release]
         updated_section = updated_versions[target_release]
         prerelease = target_release == "beta"
