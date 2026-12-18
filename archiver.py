@@ -27,7 +27,7 @@ def parse_version(version: str):
 
 
 def is_beta_version(release: str):
-    return release.lower().startswith("beta") # This is the part where he kills you
+    return release.startswith("beta") # This is the part where he kills you
     
 
 def get_xsrf_token_and_session(pt_auth: str):
