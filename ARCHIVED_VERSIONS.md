@@ -2,6 +2,8 @@
 
 This is a more organized list of the archived Polytoria builds (might not be updated).
 
+TODO: Figure out how to automate this
+
 ## Creator
 
 | Version | Published At | Release Type | SHA256 |
